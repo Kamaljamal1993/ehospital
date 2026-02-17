@@ -1,0 +1,17 @@
+server:
+  port: 8084
+  servlet:
+    context-path: /ehospital
+
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@localhost:1521:XE
+    driver-class-name: oracle.jdbc.OracleDriver
+    username: E_HOSPITAL
+    password: 12345
+
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
